@@ -1,7 +1,7 @@
 {
   "keyword": "mcp server for image editing",
   "title": "MCP Server for Image Editing: 8 Servers Claude Can Drive, Compared",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "capabilityChecks": [
     {
       "key": "hostedServer",
@@ -148,7 +148,7 @@
         "lastPush": "2026-04-14T23:18:14Z",
         "latestRelease": "v0.1.4",
         "latestReleaseDate": "2026-04-14",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -181,11 +181,11 @@
         "runsWithNoDesktopAppOpen": false
       },
       "live": {
-        "stars": 996,
+        "stars": 1047,
         "lastPush": "2026-11-27T14:45:42Z",
         "latestRelease": "v1.7.38",
         "latestReleaseDate": "2026-11-10",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -218,11 +218,11 @@
         "runsWithNoDesktopAppOpen": false
       },
       "live": {
-        "stars": 324,
-        "lastPush": "2026-11-30T19:14:23Z",
-        "latestRelease": "v0.6.1",
-        "latestReleaseDate": "2026-11-29",
-        "checkedAt": "2026-11-30"
+        "stars": 333,
+        "lastPush": "2026-12-07T18:59:31Z",
+        "latestRelease": "v0.10.0",
+        "latestReleaseDate": "2026-12-06",
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -256,10 +256,10 @@
       },
       "live": {
         "stars": 16,
-        "lastPush": "2026-10-23T18:12:43Z",
+        "lastPush": "2026-12-05T18:42:25Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -292,11 +292,11 @@
         "runsWithNoDesktopAppOpen": true
       },
       "live": {
-        "stars": 2245,
-        "lastPush": "2026-11-30T16:57:40Z",
+        "stars": 2486,
+        "lastPush": "2026-12-03T14:28:26Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
