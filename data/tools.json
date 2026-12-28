@@ -1,7 +1,7 @@
 {
   "keyword": "mcp server for image editing",
   "title": "MCP Server for Image Editing: 8 Servers Claude Can Drive, Compared",
-  "lastChecked": "2026-12-21",
+  "lastChecked": "2026-12-28",
   "capabilityChecks": [
     {
       "key": "hostedServer",
@@ -148,7 +148,7 @@
         "lastPush": "2026-12-13T16:54:26Z",
         "latestRelease": "v0.1.4",
         "latestReleaseDate": "2026-04-14",
-        "checkedAt": "2026-12-21"
+        "checkedAt": "2026-12-28"
       }
     },
     {
@@ -181,11 +181,11 @@
         "runsWithNoDesktopAppOpen": false
       },
       "live": {
-        "stars": 1181,
-        "lastPush": "2026-12-18T14:47:44Z",
-        "latestRelease": "v1.7.38",
-        "latestReleaseDate": "2026-11-10",
-        "checkedAt": "2026-12-21"
+        "stars": 1258,
+        "lastPush": "2026-12-27T21:45:09Z",
+        "latestRelease": "v1.7.40",
+        "latestReleaseDate": "2026-12-23",
+        "checkedAt": "2026-12-28"
       }
     },
     {
@@ -218,11 +218,11 @@
         "runsWithNoDesktopAppOpen": false
       },
       "live": {
-        "stars": 354,
-        "lastPush": "2026-12-16T12:39:28Z",
+        "stars": 364,
+        "lastPush": "2026-12-22T17:55:31Z",
         "latestRelease": "v0.12.0",
         "latestReleaseDate": "2026-12-16",
-        "checkedAt": "2026-12-21"
+        "checkedAt": "2026-12-28"
       }
     },
     {
@@ -255,11 +255,11 @@
         "runsWithNoDesktopAppOpen": false
       },
       "live": {
-        "stars": 23,
+        "stars": 24,
         "lastPush": "2026-12-05T18:42:25Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-12-21"
+        "checkedAt": "2026-12-28"
       }
     },
     {
@@ -292,11 +292,11 @@
         "runsWithNoDesktopAppOpen": true
       },
       "live": {
-        "stars": 2649,
+        "stars": 2676,
         "lastPush": "2026-12-17T19:42:08Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-12-21"
+        "checkedAt": "2026-12-28"
       }
     },
     {
